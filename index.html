@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MLucky リモートワーク比較｜日本在住者のためのリモートワーク ランキング</title>
+<meta name="description" content="日本在住者が応募できるリモートワーク（AI評価・アプリテスト・検索品質評価など）6サービスを、始めやすさ・言語ハードル・報酬条件の分かりやすさで比較。条件を確認してから選べる比較サイトです。">
+<link rel="canonical" href="https://dbw-cyber.github.io/mlucky-remotework/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MLucky リモートワーク比較｜日本在住者のためのリモートワーク ランキング">
+<meta property="og:description" content="日本から応募できるリモートワーク6サービスを、始めやすさで比較。必要な言語・応募条件・報酬の決まり方を確認できます。">
+<meta property="og:url" content="https://dbw-cyber.github.io/mlucky-remotework/">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="リモートワーク比較">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#f2f2f5;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7;-webkit-text-size-adjust:100%}
+.wrap{max-width:680px;margin:0 auto;padding:18px 14px 40px;position:relative}
+.brand{position:absolute;top:10px;right:14px;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:300;font-size:8.5px;letter-spacing:.34em;color:#f6f2e9}
+h1{font-size:24px;margin:22px 0 4px;line-height:1.35}
+.lead{color:#c9c9d1;font-size:14.5px;margin:0 0 6px}
+.note{color:#9a9aa5;font-size:12.5px}
+h2{font-size:18px;margin:30px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{border:1px solid #3a3a42;background:#16161a;color:#f2f2f5;border-radius:999px;padding:8px 14px;font-size:13.5px;cursor:pointer;min-height:40px}
+.chip.on{background:#f2f2f5;color:#111116;border-color:#f2f2f5;font-weight:600}
+.chip:focus-visible,.tgl:focus-visible{outline:2px solid #d4af37;outline-offset:2px}
+.count{color:#9a9aa5;font-size:12.5px;margin:6px 0 0}
+.card{background:linear-gradient(180deg,#1c1c21,#16161a);border:1px solid #2c2c33;border-radius:18px;padding:18px;margin:12px 0}
+.chead{display:flex;gap:12px;align-items:flex-start}
+.rank{flex:none;width:38px;height:38px;border-radius:50%;background:linear-gradient(180deg,#e8c766,#b8912c);color:#1a1405;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center}
+.pname{font-size:18px;font-weight:700;margin:2px 0 0;line-height:1.35}
+.psub{color:#c9c9d1;font-size:13px;margin:0}
+.scope{color:#9a9aa5;font-size:12px;margin:8px 0 0}
+.stars{color:#d4af37;font-size:16px;letter-spacing:2px;margin:8px 0 0}
+.stars b{color:#f2f2f5;font-size:15px;letter-spacing:0}
+.kv{font-size:14px;margin:7px 0 0}
+.kv span{color:#9a9aa5;font-size:12.5px;display:block}
+.caution{color:#e8c766;font-size:13px;margin:9px 0 0}
+.tgl{margin-top:12px;width:100%;background:#232329;color:#f2f2f5;border:1px solid #3a3a42;border-radius:12px;padding:11px;font-size:14px;cursor:pointer;min-height:44px}
+.detail{display:none;margin-top:14px;border-top:1px solid #2c2c33;padding-top:12px}
+.card.open .detail{display:block}
+.detail h3{font-size:13px;color:#9a9aa5;margin:14px 0 2px;font-weight:600}
+.detail p{font-size:14px;margin:0}
+.detail ol{margin:0;padding-left:20px;font-size:14px}
+.scores{display:grid;grid-template-columns:1fr auto;gap:2px 12px;font-size:13.5px;margin-top:4px}
+.scores span{color:#c9c9d1}
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid #2c2c33;border-radius:14px}
+table{border-collapse:collapse;min-width:640px;width:100%;font-size:13px}
+th,td{padding:9px 10px;border-bottom:1px solid #232329;text-align:left;vertical-align:top}
+th{color:#9a9aa5;font-weight:600;background:#121215}
+td:first-child{font-weight:600;white-space:nowrap}
+.warn{background:#121215;border:1px solid #2c2c33;border-radius:14px;padding:6px 16px;margin:12px 0}
+.warn h3{font-size:14.5px;margin:12px 0 2px}
+.warn p{font-size:13.5px;color:#c9c9d1;margin:0 0 12px}
+.method p,.method li{font-size:14px;color:#e6e6eb}
+footer{margin-top:36px;border-top:1px solid #232329;padding-top:16px;font-size:13px;color:#9a9aa5}
+footer a{color:#c9c9d1}
+.flinks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:10px}
+.empty{display:none;color:#9a9aa5;font-size:14px;padding:18px 4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="brand">MLucky</div>
+<h1>リモートワーク ランキング</h1>
+<p class="lead">日本在住者のためのリモートワーク比較</p>
+<p class="lead">AI評価からアプリテスト、検索品質評価まで — 日本から始められる仕事を集めました。人それぞれ、好みも得意なことも違うもの。条件を確認して、気になったものから検討してみてください。</p>
+<p class="note">2026年11月時点の確認内容です。掲載条件は案件・募集時期によって異なります。登録・採用・収入を保証するものではありません。</p>
+
+<div class="chips" id="chips">
+<button type="button" class="chip on" data-f="all">すべて</button>
+<button type="button" class="chip" data-f="beginner">初心者OK</button>
+<button type="button" class="chip" data-f="engok">英語が苦手でもOK</button>
+<button type="button" class="chip" data-f="real">実体験あり</button>
+<button type="button" class="chip" data-f="big">大企業・大プラットフォーム</button>
+</div>
+<p class="count" id="count"></p>
+
+<h2>ランキング TOP6</h2>
+<p class="note">タップで詳細が開きます。金額は目安として、幅のある表記にしています。</p>
+<div id="cards"></div>
+<p class="empty" id="empty">この条件に合うプラットフォームは、いまの掲載分にはありません。</p>
+
+<h2>一目で比べる</h2>
+<p class="note">金額はすべて目安です。実際の条件は応募時にご確認ください。（表は横にスクロールできます）</p>
+<div class="tblwrap"><table id="cmp">
+<thead><tr><th>プラットフォーム</th><th>報酬の目安</th><th>言語</th><th>日本在住</th><th>ひとこと</th></tr></thead>
+<tbody></tbody>
+</table></div>
+
+<h2>応募前に確認したいこと</h2>
+<div class="warn">
+<h3>DataAnnotation — 対象地域は要チェック</h3>
+<p>海外の紹介記事では定番のように登場しますが、求人によっては日本在住者が対象に含まれていないこともあるようです。「有名だから」と登録に時間をかける前に、対象地域を確認してみてください。</p>
+<h3>タスク単価の仕事は、所要時間も確認</h3>
+<p>1件当たりの報酬だけでなく、準備・作業・修正にかかる時間を確認しましょう。時間当たりの目安を自分で計算すると、比較しやすくなります。</p>
+<h3>Mindrift — 日本語のプロジェクトは少なめの様子</h3>
+<p>プラットフォーム自体は実在しますが、日本居住者向けの日本語・中国語プロジェクトはあまり見かけません（2026年11月時点）。日本語で働きたい人は、まず他の選択肢から試してみるのがよいかもしれません。</p>
+</div>
+
+<h2>ランキングの決め方</h2>
+<div class="method">
+<p>総合評価は、次の4項目を同じ重みで平均し、小数第2位を四捨五入しています。</p>
+<ul>
+<li><b>日本在住の応募可否</b>：対象地域・居住条件が明確で、日本在住のまま応募できるか。</li>
+<li><b>言語ハードル</b>：作業・選考・資料で必要になる言語力。日本語だけで進められるものほど高く、英語の読み書きが求められるものは低くなります。</li>
+<li><b>報酬条件の分かりやすさ</b>：支払いの単位・承認条件・支払方法が、応募前にどれだけ明確か（報酬が高いかどうかではなく、条件が読み取りやすいかどうかです）。</li>
+<li><b>始めやすさ</b>：登録・試験・本人確認などの準備負担が少なく、最初の一歩を踏み出しやすいか。</li>
+</ul>
+<p>この並び順は、あくまで「試しやすさ」の目安です。人それぞれ、好みや得意なことは違います。合うかどうかは、実際に試してみないと分かりません。収入や採用を保証するものではありませんので、気になったものから気軽に試してみてください。</p>
+</div>
+
+<footer>
+<div class="flinks">
+<a href="https://dbw-cyber.github.io/mlucky-uranai/">MLucky 強運占い</a>
+<a href="https://dbw-cyber.github.io/mlucky-fashion/">MLucky 今日のコーデ優勝</a>
+<a href="about.html">運営者情報・広告表記について</a>
+<a href="privacy.html">プライバシーポリシー</a>
+</div>
+<p>掲載している金額は目安で、条件は2026年11月時点の内容です。変更される場合があります。広告・PRを含む場合は該当箇所に明示します。</p>
+<p>© 2026 MLucky</p>
+</footer>
+</div>
+
+<script>
+const SCORE_NAMES=["日本在住の応募可否","言語ハードル","報酬条件の分かりやすさ","始めやすさ"];
+const P=[
+{name:"TesterWork",sub:"Global App Testing／アプリテスト（案件制）",scope:"比較対象：プラットフォーム全体（条件は参加する案件によって異なります）",score:4.5,scores:[5.0,4.0,5.0,4.0],pay:"案件制。バグ報告の承認制が中心で、時間制の案件もあり、金額は案件によって幅があります",recommend:"スマホ操作が得意で、英語の報告文なら書ける人",work:"アプリのテストケース実行（手順どおりに操作して結果を報告）と、バグ報告。案件ごとに募集がかかる案件制。",cond:"日本在住OK。登録後に審査があり、通過すると案件に応募できる。",lang:"英語は「報告文レベル」。日常会話レベルは不要だが、テスト結果を英語で書く必要がある。",payDetail:"報酬は案件ごとに決まります。バグを見つけて報告し、承認されると支払われるタイプが中心で、時間制の案件もあります。金額には案件によって幅があるので、応募時に条件を確認してください。",steps:["TesterWork に登録する","審査（プロフィール確認と、QAスキル・英語力を確認するオンライン評価）を受ける","通過後、届く案件に応募する","テストを実施し、結果を報告する","承認されると報酬が支払われる"],fit:"新しいアプリを触るのが好きな人、細かい不具合に気づくのが得意な人。案件は波があるので、気長に待てる人にも向いています。",caution:"案件は常時あるわけではなく、収入は安定しません。「登録すればすぐ稼げる」タイプではないので、良い案件を待つつもりで始めるのがおすすめです。",filters:{beginner:1,real:1},checked:"2026年11月",cmp:["案件制（金額は案件により幅あり）","英語（報告文レベル）","OK","まず試したい"]},
+{name:"TELUS Digital",sub:"日本語 QA Rater（検索品質評価）",scope:"比較対象：日本向けの特定募集（日本語 QA Rater）。以下は確認した求人の条件です。他の募集には当てはまりません",score:4.3,scores:[5.0,4.0,4.0,4.0],pay:"日本語 QA Rater、時給 ¥3,000台後半が目安",recommend:"日本語の読み書きに自信があり、試験勉強も苦にならない人",work:"検索結果や広告の品質を、日本語で評価する QA Rater（レーター）の仕事。",cond:"日本在住、日本語ネイティブ水準が目安。採用の過程で、試験や本人確認の手続きがあります。",lang:"日本語を扱う品質評価の仕事です。選考や業務資料で必要になる英語力は、募集要項で確認してください。",payDetail:"確認した日本向け募集では、日本語 QA Rater の時給は ¥3,000台後半が目安です。募集の時期や内容によって変わることがあるので、応募時に最新の条件を確認してください。",steps:["求人ページから応募する","案内に沿って学習資料で準備する","試験を受ける","本人確認の手続きを進める","通過すると作業開始"],fit:"日本語の文章を丁寧に読み比べるのが苦にならない人。試験に向けた準備も含めて、じっくり取り組める人に向いています。",caution:"試験の準備にはまとまった時間がかかります。通過できるかどうかは人によるので、まずは挑戦してみるつもりで応募するのがよいと思います。",filters:{engok:1,real:1,big:1},checked:"2026年11月",cmp:["時給 ¥3,000台後半が目安","日本語中心（英語要件は要項で確認）","OK","日本語で本格派"]},
+{name:"DataForce",sub:"TransPerfect／データ収集プロジェクト",scope:"比較対象：プラットフォーム全体（歩行データ収集は案件の一例です）",score:4.0,scores:[4.0,5.0,4.0,3.0],pay:"歩行データ収集など、1件あたり $100台の案件もあります",recommend:"外出やウォーキングが苦でなく、単発で区切って働きたい人",work:"AIの学習に使うデータを集めるプロジェクトに参加する仕事です。音声・画像・動画など複数の方法のデータ収集があり、歩きながらデータを記録する歩行データ収集のような、体を動かす案件もあります。在宅でできるものと、外出・会場参加が必要なものがあります。",cond:"日本在住でも応募できます。案件によっては年齢などの参加条件が付くことがあります。",lang:"日本向けの案内がある案件もあり、高度な英語力がなくても取り組めるものがあります。",payDetail:"金額は案件ごとに決まります。歩行データ収集の案件では、1件あたり $100台のものもあります。支払い方法は案件の案内で確認してください。",steps:["DataForce に登録する","募集中のプロジェクトに応募する","案内に沿ってデータ収集を実施する","提出・確認後、報酬が支払われる"],fit:"散歩や外出が好きな人、単発の案件で区切って働きたい人。机に向かうだけの仕事が苦手な人にも試す価値があります。",caution:"プロジェクトは不定期の募集です。年齢などの参加条件が案件ごとに違うので、応募前に確認してください。",filters:{beginner:1,engok:1,big:1},checked:"2026年11月",cmp:["1件 $100台の案件も","日本語で対応可","OK（条件は案件による）","単発・外出型も"]},
+{name:"Outlier",sub:"Scale AI／AI学習データ評価",scope:"比較対象：プラットフォーム全体（条件は参加するプロジェクトによって異なります）",score:3.5,scores:[3.0,3.0,5.0,3.0],pay:"時給はプロジェクトごとに異なり、応募時に表示されます",recommend:"自分の言語・専門性に合う募集があるか確認したい人",work:"AIの学習データ（音声・テキストなど）の評価・作成。プロジェクト単位で作業する。",cond:"日本在住OK。プロジェクトごとに審査・適性確認がある。",lang:"日本語を扱う募集もあります。応募条件やスキル確認の内容は、専門分野・プロジェクトによって異なります。英語のプロジェクトは英語力が求められるので、自分の得意な言語の募集を選ぶのがポイントです。",payDetail:"時給はプロジェクトごとに異なり、応募時に表示されます。参加する前に、そのプロジェクトの条件を確認してください。",steps:["Outlier に登録する","プロフィールと適性確認を済ませる","プロジェクトに割り当てられたら作業する","報酬は PayPal などで受け取る"],fit:"音声や文章など、自分の得意な分野のプロジェクトを選びたい人。募集の波に合わせて動ける人に向いています。",caution:"プロジェクトの募集状況は時期により変わります。登録してもすぐに仕事があるとは限らないので、他の選択肢と並行して進めるのがおすすめです。",filters:{beginner:1,engok:1,real:1,big:1},checked:"2026年11月",cmp:["プロジェクトごとに異なる","日本語案件あり／英語案件もあり","OK","募集は時期による"]},
+{name:"Welo Data",sub:"日本語 Ads Quality Rater（広告品質評価）",scope:"比較対象：日本向けの特定募集。以下は確認した求人の条件です。他の募集には当てはまりません",score:3.3,scores:[4.0,2.0,4.0,3.0],pay:"報酬は募集ごとに異なります（応募時に確認）",recommend:"日本語の広告感覚に自信があり、英語の読み書きもこなせる人",work:"オンライン広告の品質を評価する Ads Quality Rater。日本語の広告が対象。",cond:"日本在住OK。応募後に選考がある。",lang:"日本語と英語の両方で広告評価を行う募集があり、英語の読み書き（B2 相当が目安）が求められます（2026-11-28 公式募集で確認）。応募前に、対象募集の言語要件を必ず確認してください。",payDetail:"報酬は募集ごとに決まり、タスク単位の支払いに時間当たりの換算額が併記される形が確認できました。正確な条件は応募時に確認してください。",steps:["Welo Data の求人から応募する","選考・案内を待つ","通過すれば評価作業を開始する"],fit:"広告や文章への感覚に自信があり、英語の読み書きにも抵抗がない人。",caution:"応募から返信まで時間がかかる場合があります。他のプラットフォームと並行して進めるのが現実的です。",filters:{beginner:1,real:1,big:1},checked:"2026年11月（2026-11-28 再確認）",cmp:["募集ごとに確認","英語の読み書きが必要","OK","日本語の広告評価"]},
+{name:"RWS TrainAI",sub:"AIデータ評価",scope:"比較対象：コミュニティ全体（条件はプロジェクトによって異なります）",score:3.3,scores:[4.0,2.0,4.0,3.0],pay:"報酬はプロジェクトごとに異なります（応募時に確認）",recommend:"英語の読み書きに慣れている人",work:"AIデータの評価・作成などに参加するコミュニティです。タスクの内容によって、求められる言語レベルが変わります。",cond:"日本在住でも応募できます。",lang:"英語での作業が中心のプロジェクトが多い傾向です。応募前に、求められる言語レベルを確認してください。",payDetail:"報酬はプロジェクトごとに異なります。応募時に条件を確認してください。",steps:["TrainAI に登録する","言語・適性の確認を受ける","タスクに割り当てられたら作業する"],fit:"英語を使う仕事に挑戦してみたい人。英語に自信がない場合は、まず日本語中心の選択肢から試すのもよいと思います。",caution:"「日本在住OK」と「自分の英語力で進められるか」は別の話です。応募前に、求められる言語レベルを確認してください。",filters:{big:1},checked:"2026年11月",cmp:["プロジェクトごとに確認","英語での作業が中心","OK","英語を使いたい人向け"]}
+];
+function starStr(s){const f=Math.floor(s),h=(s-f)>=0.25&&(s-f)<0.75;let out="";for(let i=0;i<5;i++){out+=(i<f||(i===f&&h))?"★":"☆";}return out;}
+function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+let curFilter="all";
+function render(){
+  const list=P.map((p,i)=>({p:p,rank:i+1})).filter(x=>curFilter==="all"||x.p.filters[curFilter]);
+  document.getElementById("count").textContent="該当 "+list.length+" 件";
+  document.getElementById("empty").style.display=list.length?"none":"block";
+  document.getElementById("cards").innerHTML=list.map(x=>{
+    const p=x.p;
+    const scores=p.scores.map((v,i)=>"<span>"+(i+1)+" "+SCORE_NAMES[i]+"</span><b>"+v.toFixed(1)+"</b>").join("");
+    const steps=p.steps.map(s=>"<li>"+esc(s)+"</li>").join("");
+    return '<article class="card"><div class="chead"><div class="rank">'+x.rank+'</div><div><p class="pname">'+esc(p.name)+'</p><p class="psub">'+esc(p.sub)+'</p></div></div>'
+    +'<p class="scope">'+esc(p.scope)+'</p>'
+    +'<p class="stars">'+starStr(p.score)+' <b>'+p.score.toFixed(1)+'</b></p>'
+    +'<p class="kv"><span>報酬</span>'+esc(p.pay)+'</p>'
+    +'<p class="kv"><span>向いている人</span>'+esc(p.fit)+'</p>'
+    +'<p class="caution">注意：'+esc(p.caution)+'</p>'
+    +'<button type="button" class="tgl">条件と始め方を見る ▽</button>'
+    +'<div class="detail">'
+    +'<h3>仕事内容</h3><p>'+esc(p.work)+'</p>'
+    +'<h3>応募条件</h3><p>'+esc(p.cond)+'</p>'
+    +'<h3>言語要件</h3><p>'+esc(p.lang)+'</p>'
+    +'<h3>報酬の目安</h3><p>'+esc(p.payDetail)+'</p>'
+    +'<h3>始め方</h3><ol>'+steps+'</ol>'
+    +'<h3>おすすめ</h3><p>'+esc(p.recommend)+'</p>'
+    +'<h3>評価の内訳（5点満点）</h3><div class="scores">'+scores+'</div>'
+    +'<p class="note" style="margin-top:10px">情報確認：'+esc(p.checked)+'</p>'
+    +'</div></article>';
+  }).join("");
+  document.querySelectorAll(".tgl").forEach(b=>b.addEventListener("click",()=>{
+    const card=b.closest(".card");const open=card.classList.toggle("open");
+    b.textContent=open?"閉じる △":"条件と始め方を見る ▽";
+  }));
+  document.querySelector("#cmp tbody").innerHTML=list.map(x=>{
+    const c=x.p.cmp;
+    return "<tr><td>"+x.rank+". "+esc(x.p.name)+"</td><td>"+esc(c[0])+"</td><td>"+esc(c[1])+"</td><td>"+esc(c[2])+"</td><td>"+esc(c[3])+"</td></tr>";
+  }).join("");
+}
+document.querySelectorAll("#chips .chip").forEach(ch=>ch.addEventListener("click",()=>{
+  document.querySelectorAll("#chips .chip").forEach(c=>c.classList.remove("on"));
+  ch.classList.add("on");curFilter=ch.dataset.f;render();
+}));
+render();
+</script>
+</body>
+</html>
