@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dbw-cyber.github.io/mlucky-remotework/sitemap.xml
