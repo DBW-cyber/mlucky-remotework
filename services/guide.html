@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>リモートワークの始め方｜自分に合うサービスの選び方｜MLucky</title>
+  <meta name="description" content="在宅・リモートワークを初めて探す人向けの初心者ガイド。仕事の3分類（AI・品質評価／アプリテスト／データ収集）、英語・時間・仕事内容での選び方、怪しい案件の見分け方、始める前の準備をまとめました。">
+  <link rel="canonical" href="https://dbw-cyber.github.io/mlucky-remotework/services/guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="MLucky">
+  <meta property="og:title" content="リモートワークの始め方｜自分に合うサービスの選び方｜MLucky">
+  <meta property="og:description" content="在宅・リモートワークを初めて探す人向けの初心者ガイド。仕事の3分類（AI・品質評価／アプリテスト／データ収集）、英語・時間・仕事内容での選び方、怪しい案件の見分け方、始める前の準備をまとめました。">
+  <meta property="og:url" content="https://dbw-cyber.github.io/mlucky-remotework/services/guide.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#101112">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="icon" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QT8DEPDFCJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QT8DEPDFCJ');
+  </script>
+  <style>
+    :root {
+      --bg: #101112; --panel: #191b1e; --panel-high: #222529;
+      --text: #f4f1eb; --muted: #b7b8bc; --soft: #999da5;
+      --gold: #e8cf98; --gold-light: #f5e3bd;
+      --line: rgba(255, 255, 255, .12); --radius: 20px; --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      font-size: 15px; line-height: 1.9; -webkit-text-size-adjust: 100%;
+      overflow-wrap: anywhere;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .header {
+      position: sticky; top: 0; z-index: 30;
+      border-bottom: 1px solid var(--line);
+      background: rgba(16, 17, 18, .94);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 76px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; }
+    .brand-mark {
+      display: grid; place-items: center; width: 39px; height: 39px;
+      border: 1px solid rgba(232, 207, 152, .45); border-radius: 12px;
+      color: var(--gold); font-family: Georgia, serif; font-size: 28px; font-style: italic; line-height: 1;
+    }
+    .brand-name { display: block; font-family: Georgia, serif; font-size: 25px; line-height: 1.2; }
+    .brand-caption { display: block; margin-top: 3px; color: var(--soft); font-size: 8px; letter-spacing: .16em; }
+    .nav { display: flex; align-items: center; gap: 22px; }
+    .nav a { font-size: 13px; color: var(--muted); }
+    .nav a:hover { color: var(--text); }
+    .nav-cta {
+      padding: 9px 16px; border: 1px solid rgba(232, 207, 152, .45);
+      border-radius: 999px; color: var(--gold) !important; font-weight: 650;
+    }
+    .article { max-width: 800px; margin: 0 auto; padding: 44px 0 10px; }
+    .breadcrumb { color: var(--soft); font-size: 12px; margin-bottom: 26px; }
+    .breadcrumb a { text-decoration: underline; text-underline-offset: 3px; }
+    .eyebrow {
+      display: block; margin-bottom: 10px; color: var(--gold);
+      font-size: 10px; font-weight: 700; letter-spacing: .19em; text-transform: uppercase;
+    }
+    h1 { font-size: clamp(28px, 5.4vw, 40px); line-height: 1.45; margin-bottom: 14px; }
+    .page-sub { color: var(--muted); font-size: 15px; margin-bottom: 30px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px; }
+    .tag {
+      padding: 5px 13px; border: 1px solid var(--line); border-radius: 999px;
+      color: var(--muted); font-size: 12px; background: var(--panel);
+    }
+    .summary-box {
+      border: 1px solid rgba(232, 207, 152, .35); border-left: 4px solid var(--gold);
+      border-radius: 14px; background: var(--panel); padding: 22px 24px; margin-bottom: 44px;
+    }
+    .summary-box h2 { font-size: 15px; margin-bottom: 12px; color: var(--gold-light); }
+    .summary-box dl { margin: 0; }
+    .summary-box .row { display: flex; gap: 14px; padding: 7px 0; }
+    .summary-box dt { flex: 0 0 92px; color: var(--gold); font-weight: 700; font-size: 13px; padding-top: 2px; }
+    .summary-box dd { margin: 0; color: var(--text); }
+    section.block { margin-bottom: 46px; }
+    section.block h2 {
+      font-size: clamp(20px, 3vw, 25px); margin-bottom: 16px;
+      padding-bottom: 10px; border-bottom: 1px solid var(--line);
+    }
+    section.block p { color: var(--muted); margin-bottom: 14px; }
+    section.block p strong, section.block li strong { color: var(--text); }
+    ol.steps, ul.plain { color: var(--muted); padding-left: 22px; margin: 0 0 14px; }
+    ol.steps li, ul.plain li { margin-bottom: 10px; }
+    .memo { border: 1px solid var(--line); border-radius: 14px; background: var(--panel); overflow: hidden; }
+    .memo .row { display: flex; gap: 14px; padding: 15px 20px; }
+    .memo .row + .row { border-top: 1px solid var(--line); }
+    .memo dt { flex: 0 0 108px; font-weight: 700; font-size: 13px; color: var(--gold-light); padding-top: 2px; }
+    .memo dd { margin: 0; color: var(--muted); }
+    .faq {
+      border: 1px solid var(--line); border-radius: 14px;
+      background: var(--panel); margin-bottom: 12px;
+    }
+    .faq summary {
+      min-height: 56px; padding: 17px 50px 17px 22px;
+      font-size: 14px; font-weight: 600; cursor: pointer; list-style: none;
+    }
+    .faq p { margin: 0; padding: 0 22px 20px; color: var(--muted); font-size: 13.5px; line-height: 2; }
+    .cta-box {
+      border: 1px solid rgba(232, 207, 152, .35); border-radius: 16px;
+      background: var(--panel); padding: 26px 24px; text-align: center; margin-bottom: 40px;
+    }
+    .cta-box p { color: var(--muted); font-size: 13px; margin-bottom: 16px; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 48px; padding: 11px 22px; border: 1px solid var(--line);
+      border-radius: 11px; background: transparent; color: var(--text);
+      font-size: 13px; font-weight: 650; text-align: center;
+    }
+    .button.primary { background: var(--gold); border-color: var(--gold); color: #211a10; }
+    .source-note { text-align: center; color: var(--soft); font-size: 12px; margin-top: 12px; }
+    .source-note a { text-decoration: underline; text-underline-offset: 3px; }
+    .related { display: flex; flex-wrap: wrap; gap: 10px; }
+    .related a {
+      padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px;
+      font-size: 13px; color: var(--muted); background: var(--panel);
+    }
+    .related a:hover { color: var(--gold); border-color: rgba(232, 207, 152, .45); }
+    .updated { color: var(--soft); font-size: 12px; margin-bottom: 8px; }
+    .fineprint { color: var(--soft); font-size: 12px; line-height: 1.9; }
+    footer { margin-top: 30px; padding: 36px 0 26px; border-top: 1px solid var(--line); background: rgba(0, 0, 0, .13); }
+    .footer-top { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
+    .footer-description { max-width: 310px; margin: 12px 0 0; color: var(--soft); font-size: 11px; }
+    .footer-links { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 4px 22px; max-width: 580px; }
+    .footer-links a { font-size: 13px; color: var(--muted); }
+    .footer-bottom { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--soft); font-size: 11.5px; }
+    .footer-bottom p { margin-bottom: 6px; }
+    @media (max-width: 720px) {
+      .container { width: calc(100% - 36px); }
+      .header-inner { min-height: 68px; }
+      .brand-mark { width: 35px; height: 35px; }
+      .brand-name { font-size: 22px; }
+      .nav a:not(.nav-cta) { display: none; }
+      .summary-box .row, .memo .row { flex-direction: column; gap: 2px; }
+      .summary-box dt, .memo dt { flex: none; }
+      .footer-links { justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="MLucky トップへ">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>
+          <span class="brand-name">MLucky</span>
+          <span class="brand-caption">REMOTE WORK GUIDE</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a href="../index.html#services">サービスを探す</a>
+        <a href="../index.html#compare">比較表</a>
+        <a href="../index.html#guide">応募前の確認</a>
+        <a class="nav-cta" href="../index.html#services">選択肢を見る ↓</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <article class="article">
+      <p class="breadcrumb"><a href="../index.html">トップ</a> ＞ サービス別詳細 ＞ リモートワークの始め方</p>
+      <span class="eyebrow">Beginner guide</span>
+      <h1>リモートワークの始め方</h1>
+      <p class="page-sub">自分に合うサービスの選び方 ― 分類と条件を知るところから、無理なく始めるための案内です。</p>
+      <div class="tags"><span class="tag">初心者ガイド</span><span class="tag">在宅ワーク 始め方</span><span class="tag">サービスの選び方</span></div>
+      <div class="summary-box">
+        <h2>このサービスの要約</h2>
+        <dl>
+        <div class="row"><dt>このページの内容</dt><dd>家でできる仕事を初めて探す人に向けて、仕事の分類と、自分に合うサービスの選び方を順に案内します。</dd></div>
+        <div class="row"><dt>選び方の軸</dt><dd>仕事内容・英語・時間の使い方。この3つを先に決めると、候補が絞りやすくなります。</dd></div>
+        <div class="row"><dt>大切な前提</dt><dd>どのサービスも、登録すれば収入が得られるものではありません。条件を知って、試せるところから始めるためのガイドです。</dd></div>
+        </dl>
+      </div>      <section class="block">
+        <span class="eyebrow">Categories</span>
+        <h2>仕事は、大きく3つに分かれます</h2>
+        <p>海外のリモートワーク・プラットフォームの仕事は、内容で分けると<strong>「AI・品質評価」「アプリテスト」「データ収集」</strong>の3種類が中心です。名前は難しく見えますが、やることはそれぞれ違います。自分が続けられそうな作業の形から選ぶのが、最初の近道です。</p>
+        <p><strong>AI・品質評価</strong>は、検索結果や広告、AI の回答などを、決められた基準に沿って判定する仕事です。読む力と、基準に沿って判断する丁寧さが求められます。本サイトでは TELUS Digital、Outlier、Welo Data、RWS TrainAI がこの分類です。</p>
+        <p><strong>アプリテスト</strong>は、アプリや Web サイトを実際に操作し、不具合を見つけて報告する仕事です。手順を文章で説明する力が大切で、本サイトでは TesterWork がこの分類です。</p>
+        <p><strong>データ収集</strong>は、音声の収録や写真の撮影など、AI の学習に使うデータを集める仕事です。プロジェクト単位の募集が多く、本サイトでは DataForce がこの分類です。自宅で完結しない案件も含まれるため、参加場所の確認が欠かせません。</p>
+      </section>      <section class="block">
+        <span class="eyebrow">Choose</span>
+        <h2>条件で選ぶ ― 英語・時間・仕事内容</h2>
+        <p><strong>英語。</strong>「日本語の仕事」と「英語が不要」は、同じではありません。日本語の品質評価の仕事でも、ガイドラインや連絡が英語だったり、応募条件に英語の読み書き（B2 相当が目安とされる公募もあります）が含まれていたりします。英語に不安がある人は、まず募集の要件欄で英語条件を確認する習慣をつけてください。それだけで、合わない応募を避けられます。</p>
+        <p><strong>時間。</strong>仕事の形は、大きく分けて「案件が来たときに取り組む」タイプと、「週あたりの作業時間が決まる」タイプがあります。スキマ時間で試したい人は前者、生活のリズムに組み込みたい人は後者が向いています。準備や学習にかかる時間が報酬に含まれるかどうかも、応募前に確認したい点です。</p>
+        <p><strong>仕事内容。</strong>読む・判断する作業が好きか、操作して確かめる作業が好きか、体を動かす収録型がよいか。得意な形は人によって違います。分類の説明と照らして、続けられそうなものから試してください。</p>
+      </section>      <section class="block">
+        <span class="eyebrow">Safety</span>
+        <h2>怪しい案件の見分け方</h2>
+        <p>残念ながら、在宅ワークを探す人を狙った不審な勧誘もあります。次のような特徴がある場合は、応じないでください。</p>
+      </section>        <ul class="plain">
+          <li><strong>前払いを求める</strong> ― 登録料、教材費、保証金などの名目で、仕事の前に支払いを求めるもの。</li>
+          <li><strong>収入を保証する表現</strong> ― 「誰でも月◯万円」など、成果を約束する言い方をするもの。正規のプラットフォームは、登録や採用、収入を保証しません。</li>
+          <li><strong>公式の経路以外へ誘導する</strong> ― 公式サイトや公式の応募ページを避け、個人間の連絡だけで手続きを進めようとするもの。</li>
+          <li><strong>アカウントの貸与や、他人の名義での作業を求める</strong> ― 規約違反であり、トラブルの原因になります。</li>
+        </ul>
+      <section class="block">
+        <span class="eyebrow">Prepare</span>
+        <h2>始める前の準備</h2>
+        <p>応募の前に、次を用意しておくと手続きが進めやすくなります。いずれも一般的な準備で、特定のサービスへの登録を勧めるものではありません。</p>
+      </section>        <ul class="plain">
+          <li><strong>連絡用のメールアドレス</strong> ― 応募や選考の連絡はメールが中心です。普段使うものとは分けておくと管理しやすくなります。</li>
+          <li><strong>本人確認の書類</strong> ― 提出を求められる場合があります。提出先が公式の手続きであることと、利用目的を確認してから送ってください。</li>
+          <li><strong>支払いの受け取り手段</strong> ― 海外プラットフォームでは、オンラインの決済サービスなど指定の受け取り方法が案内されることがあります。公式の案内で確認し、必要なら事前に用意します。</li>
+          <li><strong>作業環境</strong> ― パソコンやスマートフォン、安定した通信環境。評価や収録の仕事では、静かな場所が必要になる場合もあります。</li>
+        </ul>
+      <section class="block">
+        <span class="eyebrow">Details</span>
+        <h2>サービス別の詳細ページ</h2>
+        <p>気になるサービスがあれば、詳細ページで仕事内容・始め方・条件メモを確認してください。</p>
+        <div class="related">
+        <a href="testerwork.html">TesterWork の詳細 ― アプリテスト</a>
+        <a href="telus.html">TELUS Digital の詳細 ― AI・品質評価</a>
+        <a href="dataforce.html">DataForce の詳細 ― データ収集</a>
+        <a href="outlier.html">Outlier の詳細 ― AI・品質評価</a>
+        <a href="welo.html">Welo Data の詳細 ― AI・品質評価</a>
+        <a href="rws.html">RWS TrainAI の詳細 ― AI・品質評価</a>
+        <a href="../index.html#services">サービス一覧に戻る</a>
+        </div>
+      </section>      <p class="updated">最終確認日：2026年12月1日（掲載内容は確認日時点の公式公開情報に基づきます）</p>
+      <p class="fineprint">このページは MLucky リモートワーク比較のサービス別詳細です。掲載の順序や番号は識別用のもので、おすすめ順位や収入の高さを表すものではありません。登録・採用・継続的な仕事・収入を保証するものではありません。応募や参加は、各サービスの公式サイトで条件を確認したうえで、ご自身の判断で行ってください。</p>
+    </article>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="../index.html" aria-label="MLucky トップへ">
+            <span class="brand-mark" aria-hidden="true">M</span>
+            <span>
+              <span class="brand-name">MLucky</span>
+              <span class="brand-caption">REMOTE WORK GUIDE</span>
+            </span>
+          </a>
+          <p class="footer-description">
+            条件を知って、自分に合う働き方を選ぶ。
+            日本在住者のための仕事探しガイド。
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="../index.html#method">掲載方針</a>
+          <a href="../about.html">運営者情報・広告表記</a>
+          <a href="../privacy.html">プライバシーポリシー</a>
+          <a href="https://dbw-cyber.github.io/mlucky-uranai/">MLucky 強運占い</a>
+          <a href="https://dbw-cyber.github.io/mlucky-fashion/">MLucky 今日のコーデ優勝</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          募集状況・条件は変更される場合があります。
+          掲載内容は参考情報であり、応募可否・採用・報酬を保証しません。
+          広告・PR・紹介報酬があるリンクは、該当箇所に表示します。
+        </p>
+        <p>© 2026 MLucky</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
