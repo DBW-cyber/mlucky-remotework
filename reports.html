@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+
+  <title>調査レポート｜MLucky リモートワーク比較</title>
+  <meta name="description" content="MLucky リモートワーク比較の調査レポート一覧。働き方をめぐる調査・検証レポートをまとめています。">
+
+  <link rel="canonical" href="https://dbw-cyber.github.io/mlucky-remotework/reports.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="MLucky">
+  <meta property="og:title" content="調査レポート｜MLucky リモートワーク比較">
+  <meta property="og:description" content="働き方をめぐる調査・検証レポートの一覧です。">
+  <meta property="og:url" content="https://dbw-cyber.github.io/mlucky-remotework/reports.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#101112">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <style>
+    :root {
+      --bg: #101112;
+      --panel: #191b1e;
+      --panel-high: #222529;
+      --text: #f4f1eb;
+      --muted: #b7b8bc;
+      --soft: #999da5;
+      --gold: #e8cf98;
+      --gold-light: #f5e3bd;
+      --gold-wash: rgba(232, 207, 152, .07);
+      --line: rgba(255, 255, 255, .12);
+      --radius: 20px;
+      --max: 1160px;
+      --shadow: 0 24px 65px rgba(0, 0, 0, .22);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family:
+        -apple-system, BlinkMacSystemFont, "Segoe UI",
+        "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+        "Yu Gothic", Meiryo, sans-serif;
+      font-size: 14px;
+      line-height: 1.85;
+      -webkit-text-size-adjust: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    ::selection { background: var(--gold); color: #17130d; }
+
+    a { color: inherit; text-decoration: none; }
+
+    :focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    h1, h2, p { margin-top: 0; }
+
+    h1, h2 { line-height: 1.45; letter-spacing: -.025em; }
+
+    .container {
+      width: min(var(--max), calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .eyebrow {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .19em;
+      text-transform: uppercase;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 11px 20px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      background: transparent;
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 650;
+      text-align: center;
+      transition: background .2s, border-color .2s;
+    }
+
+    .button:hover {
+      border-color: rgba(232, 207, 152, .5);
+      background: var(--gold-wash);
+    }
+
+    /* ---------- Header ---------- */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      border-bottom: 1px solid var(--line);
+      background: rgba(16, 17, 18, .94);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 76px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 39px;
+      height: 39px;
+      border: 1px solid rgba(232, 207, 152, .45);
+      border-radius: 12px;
+      color: var(--gold);
+      font-family: Georgia, serif;
+      font-size: 28px;
+      font-style: italic;
+      line-height: 1;
+    }
+
+    .brand-name {
+      display: block;
+      font-family: Georgia, serif;
+      font-size: 25px;
+      line-height: 1.2;
+    }
+
+    .brand-caption {
+      display: block;
+      margin-top: 3px;
+      color: var(--soft);
+      font-size: 8px;
+      letter-spacing: .16em;
+    }
+
+    .nav { display: flex; align-items: center; gap: 28px; }
+
+    .nav a {
+      padding-block: 10px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .nav a:hover { color: var(--gold); }
+
+    .nav .nav-cta {
+      padding: 8px 15px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--text);
+    }
+
+    /* ---------- Page body ---------- */
+    .back { margin: 26px 0 0; font-size: 14px; }
+
+    .back a { color: var(--muted); }
+
+    .back a:hover { color: var(--gold); }
+
+    .page-head { padding: 30px 0 8px; }
+
+    .page-head h1 {
+      margin-bottom: 10px;
+      font-size: clamp(27px, 3.4vw, 36px);
+    }
+
+    .page-head p { color: var(--muted); font-size: 13px; }
+
+    .report-list { padding-bottom: 20px; }
+
+    .report-card {
+      display: block;
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background:
+        linear-gradient(155deg, rgba(255, 255, 255, .02), transparent 60%),
+        var(--panel);
+      transition: border-color .2s;
+    }
+
+    .report-card:hover { border-color: rgba(232, 207, 152, .38); }
+
+    .report-card-date {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--soft);
+      font-size: 11px;
+      letter-spacing: .08em;
+    }
+
+    .report-card-title {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.55;
+    }
+
+    .report-card-desc {
+      display: block;
+      margin-bottom: 16px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.95;
+    }
+
+    .report-card-more {
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 650;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      margin-top: 20px;
+      padding: 36px 0 26px;
+      border-top: 1px solid var(--line);
+      background: rgba(0, 0, 0, .13);
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 30px;
+      margin-bottom: 25px;
+    }
+
+    .footer-description {
+      max-width: 310px;
+      margin: 12px 0 0;
+      color: var(--soft);
+      font-size: 11px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: 4px 22px;
+      max-width: 580px;
+    }
+
+    .footer-links a {
+      display: inline-block;
+      min-height: 44px;
+      padding: 10px 0;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .footer-links a:hover { color: var(--gold); }
+
+    .footer-sns {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      padding-top: 18px;
+    }
+
+    .footer-sns a { color: var(--muted); line-height: 0; }
+
+    .footer-sns a:hover { color: var(--gold); }
+
+    .footer-sns svg { width: 22px; height: 22px; fill: currentColor; }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 25px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--soft);
+      font-size: 10px;
+    }
+
+    .footer-bottom p { margin: 0; }
+
+    .footer-bottom p:first-child { max-width: 800px; }
+
+    @media (max-width: 760px) {
+      .container { width: calc(100% - 36px); }
+      .header-inner { min-height: 68px; }
+      .brand-mark { width: 35px; height: 35px; }
+      .brand-name { font-size: 22px; }
+      .nav .desktop-link { display: none; }
+      .nav .nav-cta { font-size: 11px; padding: 7px 12px; }
+      .footer-top { flex-direction: column; gap: 20px; }
+      .footer-links { justify-content: flex-start; }
+      .footer-bottom { flex-direction: column; gap: 15px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="MLucky トップへ">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>
+          <span class="brand-name">MLucky</span>
+          <span class="brand-caption">REMOTE WORK GUIDE</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a class="desktop-link" href="index.html#services">サービスを探す</a>
+        <a class="desktop-link" href="index.html#compare">比較表</a>
+        <a class="desktop-link" href="index.html#guide">応募前の確認</a>
+        <a class="nav-cta" href="index.html#services">選択肢を見る ↓</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="back"><a href="index.html">← <span data-i18n="backLabel">トップページに戻る</span></a></p>
+
+    <div class="page-head">
+      <span class="eyebrow">Research reports</span>
+      <h1 data-i18n="secTitle">調査レポート</h1>
+      <p data-i18n="secSub">働き方をめぐる調査・検証レポートです。</p>
+    </div>
+
+    <div class="report-list">
+      <a class="report-card" id="dk-card" href="https://dbw-cyber.github.io/pdld/reports/dankoe-ai-business-report-2026-11-29.html">
+        <span class="report-card-date" data-i18n="dkDate">2026年11月29日</span>
+        <span class="report-card-title" data-i18n="dkTitle">Dan Koe『2027年に最も儲かるAIビジネス』調査レポート</span>
+        <span class="report-card-desc" data-i18n="dkFull">X で約310万回読まれた Dan Koe の長文を検証したリサーチレポート。「一人クリエイティブチーム」というモデル――ブランド戦略・コンテンツ戦略・制作の三役、思想署名の抽出、研究に基づくコンテンツ地図、「許可なき弟子」の集客法――を整理し、収入数字に市場データの裏づけがない点と、記事自体が著者のツールへの集客である点も指摘する。FunnyKitten の「一人アーティスト会社」への借用点までを分析する。</span>
+        <span class="report-card-more" data-i18n="readMore">レポートを読む →</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="index.html" aria-label="MLucky トップへ">
+            <span class="brand-mark" aria-hidden="true">M</span>
+            <span>
+              <span class="brand-name">MLucky</span>
+              <span class="brand-caption">REMOTE WORK GUIDE</span>
+            </span>
+          </a>
+
+          <p class="footer-description">
+            条件を知って、自分に合う働き方を選ぶ。
+            日本在住者のための仕事探しガイド。
+          </p>
+        </div>
+
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="index.html#method">掲載方針</a>
+          <a href="about.html">運営者情報・広告表記</a>
+          <a href="privacy.html">プライバシーポリシー</a>
+          <a href="https://dbw-cyber.github.io/mlucky-uranai/">MLucky 強運占い</a>
+          <a href="https://dbw-cyber.github.io/mlucky-fashion/">MLucky 今日のコーデ優勝</a>
+          
+        </nav>
+      </div>
+
+      <div class="footer-sns">
+        <a href="https://www.instagram.com/mlucky.ai.jp/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+        <a href="https://www.threads.com/@mlucky.ai.jp" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          募集状況・条件は変更される場合があります。
+          掲載内容は参考情報であり、応募可否・採用・報酬を保証しません。
+          広告・PR・紹介報酬があるリンクは、該当箇所に表示します。
+        </p>
+        <p>© 2026 MLucky</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", "G-QT8DEPDFCJ");
+    (function () {
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=G-QT8DEPDFCJ";
+      document.head.appendChild(s);
+    })();
+  </script>
+
+  <script>
+    (function () {
+      "use strict";
+      var URLS = {
+        ja: "https://dbw-cyber.github.io/pdld/reports/dankoe-ai-business-report-2026-11-29.html",
+        zh: "https://dbw-cyber.github.io/pdld/reports/dankoe-ai-business-report-2026-11-29.zh.html",
+        en: "https://dbw-cyber.github.io/pdld/reports/dankoe-ai-business-report-2026-11-29.en.html"
+      };
+      var I18N = {
+        ja: {
+          backLabel: "トップページに戻る",
+          secTitle: "調査レポート",
+          secSub: "働き方をめぐる調査・検証レポートです。",
+          dkDate: "2026年11月29日",
+          dkTitle: "Dan Koe『2027年に最も儲かるAIビジネス』調査レポート",
+          dkFull: "X で約310万回読まれた Dan Koe の長文を検証したリサーチレポート。「一人クリエイティブチーム」というモデル――ブランド戦略・コンテンツ戦略・制作の三役、思想署名の抽出、研究に基づくコンテンツ地図、「許可なき弟子」の集客法――を整理し、収入数字に市場データの裏づけがない点と、記事自体が著者のツールへの集客である点も指摘する。FunnyKitten の「一人アーティスト会社」への借用点までを分析する。",
+          readMore: "レポートを読む →"
+        },
+        zh: {
+          backLabel: "返回首页",
+          secTitle: "调研报告",
+          secSub: "关于工作方式的调研与验证报告。",
+          dkDate: "2026年11月29日",
+          dkTitle: "Dan Koe《2027 年最赚钱的 AI 生意》调研报告",
+          dkFull: "一份拆解 Dan Koe 在 X 上约 310 万浏览长文的研究报告：他的「一人创意团队」模式——品牌策略、内容策略、内容生产三岗合一，思想签名访谈、内容地图、无许可学徒获客法——逐项整理；同时指出其收入数字无市场数据支撑、全文实为其工具 Eden 的获客内容；并分析这套框架对 FunnyKitten「一人艺人公司」的可借鉴之处。",
+          readMore: "阅读报告 →"
+        },
+        en: {
+          backLabel: "Back to top page",
+          secTitle: "Research reports",
+          secSub: "Research and verification reports on new ways of working.",
+          dkDate: "November 29, 2026",
+          dkTitle: "Dan Koe's \"The Most Lucrative AI Business to Start in 2027\" — Research Report",
+          dkFull: "A research report breaking down Dan Koe's X article (~3.1M views): the one-person creative team model — brand strategy, content strategy and production in a single person, the Intellectual Signature interview, the research-backed content map, and the Permissionless Apprentice play for a first client — alongside an audit noting that its income figures carry no market data and that the piece doubles as lead generation for the author's own tool, plus what FunnyKitten's one-person artist company can borrow from it.",
+          readMore: "Read the report →"
+        }
+      };
+      var lang = null;
+      try { lang = window.localStorage.getItem("rw-lang"); } catch (e) { lang = null; }
+      if (!I18N[lang]) {
+        var nav = (navigator.language || "ja").toLowerCase();
+        lang = nav.indexOf("zh") === 0 ? "zh" : (nav.indexOf("en") === 0 ? "en" : "ja");
+      }
+      var dict = I18N[lang];
+      document.querySelectorAll("[data-i18n]").forEach(function (el) {
+        var key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
+      var card = document.getElementById("dk-card");
+      if (card && URLS[lang]) card.href = URLS[lang];
+    })();
+  </script>
+</body>
+</html>
