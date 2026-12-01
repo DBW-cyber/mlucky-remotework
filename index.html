@@ -460,6 +460,96 @@
 
     .trust-item p { margin: 0; color: var(--soft); font-size: 11px; }
 
+    /* ---------- Latest report bar / Reports ---------- */
+    .report-bar {
+      display: block;
+      border-bottom: 1px solid var(--line);
+      background: var(--gold-wash);
+    }
+
+    .report-bar-inner {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 44px;
+      padding-block: 6px;
+    }
+
+    .report-bar-label {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      white-space: nowrap;
+    }
+
+    .report-bar-badge {
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #211a10;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .1em;
+    }
+
+    .report-bar-title {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: var(--text);
+      font-size: 12px;
+    }
+
+    .report-bar-arrow { color: var(--gold); flex-shrink: 0; }
+
+    .report-bar:hover .report-bar-title { color: var(--gold); }
+
+    .report-card {
+      display: block;
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background:
+        linear-gradient(155deg, rgba(255, 255, 255, .02), transparent 60%),
+        var(--panel);
+      transition: border-color .2s;
+    }
+
+    .report-card:hover { border-color: rgba(232, 207, 152, .38); }
+
+    .report-card-date {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--soft);
+      font-size: 11px;
+      letter-spacing: .08em;
+    }
+
+    .report-card-title {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.55;
+    }
+
+    .report-card-desc {
+      display: block;
+      margin-bottom: 16px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.95;
+    }
+
+    .report-card-more {
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 650;
+    }
+
     /* ---------- Sections / Filters ---------- */
     .section { margin-bottom: 64px; }
 
@@ -1163,6 +1253,17 @@
     </div>
   </header>
 
+  <!-- REPORT-BAR:START -->
+  <a class="report-bar" href="reports.html">
+    <span class="container report-bar-inner">
+      <span class="report-bar-label" data-i18n="barLabel">最新レポート</span>
+      <span class="report-bar-badge" aria-hidden="true">NEW</span>
+      <span class="report-bar-title" data-i18n="dkTitle">Dan Koe『2027年に最も儲かるAIビジネス』調査レポート</span>
+      <span class="report-bar-arrow" aria-hidden="true">→</span>
+    </span>
+  </a>
+  <!-- REPORT-BAR:END -->
+
   <main id="main" class="container">
 
     <section class="hero" aria-labelledby="hero-title">
@@ -1555,6 +1656,25 @@
         <a class="button" href="services/guide.html">初心者ガイド：リモートワークの始め方 →</a>
       </p>
     </section>
+
+    <!-- REPORTS-SECTION:START -->
+    <section class="section" id="reports" aria-labelledby="reports-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Research reports</span>
+          <h2 id="reports-title" data-i18n="secTitle">調査レポート</h2>
+        </div>
+        <p data-i18n="secSub">働き方をめぐる調査・検証レポートです。</p>
+      </div>
+
+      <a class="report-card" href="reports.html">
+        <span class="report-card-date" data-i18n="dkDate">2026年11月29日</span>
+        <span class="report-card-title" data-i18n="dkTitle">Dan Koe『2027年に最も儲かるAIビジネス』調査レポート</span>
+        <span class="report-card-desc" data-i18n="dkShort">一人でブランド・コンテンツ・制作を回す「一人クリエイティブチーム」という働き方を検証した調査レポート。副業・独立を考える人に。</span>
+        <span class="report-card-more" data-i18n="readMore">レポートを読む →</span>
+      </a>
+    </section>
+    <!-- REPORTS-SECTION:END -->
 
     <section class="section" id="method" aria-labelledby="method-title">
       <div class="method">
@@ -2367,5 +2487,54 @@ $$
 
     loadAnalytics();
   </script>
+
+  <!-- REPORTS-I18N:START -->
+  <script>
+    (function () {
+      "use strict";
+      var I18N = {
+        ja: {
+          barLabel: "最新レポート",
+          secTitle: "調査レポート",
+          secSub: "働き方をめぐる調査・検証レポートです。",
+          dkDate: "2026年11月29日",
+          dkTitle: "Dan Koe『2027年に最も儲かるAIビジネス』調査レポート",
+          dkShort: "一人でブランド・コンテンツ・制作を回す「一人クリエイティブチーム」という働き方を検証した調査レポート。副業・独立を考える人に。",
+          readMore: "レポートを読む →"
+        },
+        zh: {
+          barLabel: "最新报告",
+          secTitle: "调研报告",
+          secSub: "关于工作方式的调研与验证报告。",
+          dkDate: "2026年11月29日",
+          dkTitle: "Dan Koe《2027 年最赚钱的 AI 生意》调研报告",
+          dkShort: "拆解「一人创意团队」工作模式的调研报告——一个人如何同时做品牌、内容与生产。适合想做副业、独立创业的人。",
+          readMore: "阅读报告 →"
+        },
+        en: {
+          barLabel: "Latest report",
+          secTitle: "Research reports",
+          secSub: "Research and verification reports on new ways of working.",
+          dkDate: "November 29, 2026",
+          dkTitle: "Dan Koe's \"The Most Lucrative AI Business to Start in 2027\" — Research Report",
+          dkShort: "A research report on the one-person creative team model — how one person runs brand, content and production solo. For aspiring solopreneurs and side-hustlers.",
+          readMore: "Read the report →"
+        }
+      };
+      var lang = null;
+      try { lang = window.localStorage.getItem("rw-lang"); } catch (e) { lang = null; }
+      if (!I18N[lang]) {
+        var nav = (navigator.language || "ja").toLowerCase();
+        lang = nav.indexOf("zh") === 0 ? "zh" : (nav.indexOf("en") === 0 ? "en" : "ja");
+      }
+      var dict = I18N[lang];
+      document.querySelectorAll("[data-i18n]").forEach(function (el) {
+        var key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
+    })();
+  </script>
+  <!-- REPORTS-I18N:END -->
 </body>
 </html>
