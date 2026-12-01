@@ -550,6 +550,51 @@
       font-weight: 650;
     }
 
+    .report-rows {
+      margin-top: 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      overflow: hidden;
+    }
+
+    .report-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      padding: 13px 18px;
+      transition: background .2s;
+    }
+
+    .report-row + .report-row { border-top: 1px solid var(--line); }
+
+    .report-row:hover { background: rgba(232, 207, 152, .05); }
+
+    .report-row-title {
+      flex: 1;
+      min-width: 0;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
+    .report-row-date {
+      color: var(--soft);
+      font-size: 11px;
+      letter-spacing: .06em;
+      white-space: nowrap;
+    }
+
+    .report-row-arrow { color: var(--gold); font-size: 13px; flex-shrink: 0; }
+
+    .report-all {
+      display: inline-block;
+      margin-top: 14px;
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 650;
+    }
+
     /* ---------- Sections / Filters ---------- */
     .section { margin-bottom: 64px; }
 
@@ -1672,12 +1717,37 @@
         <button type="button" onclick="rwSetLang('en')" style="background:transparent;border:1px solid #3a3f4a;color:#9aa3b2;border-radius:999px;padding:4px 12px;font-size:12px;cursor:pointer;">English</button>
       </div>
 
-      <a class="report-card" href="reports.html">
-        <span class="report-card-date" data-i18n="dkDate">2026年11月29日</span>
-        <span class="report-card-title" data-i18n="dkTitle">Dan Koe『2027年に最も儲かるAIビジネス』調査レポート</span>
-        <span class="report-card-desc" data-i18n="dkShort">一人でブランド・コンテンツ・制作を回す「一人クリエイティブチーム」という働き方を検証した調査レポート。副業・独立を考える人に。</span>
+      <a class="report-card" href="reports/outlier.html">
+        <span class="report-card-date" data-i18n="rOlDate">2026年12月1日</span>
+        <span class="report-card-title" data-i18n="rOlTitle">Outlier 調査レポート：AIトレーニングの仕組みと日本在住者の参加条件</span>
+        <span class="report-card-desc" data-i18n="rOlShort">Scale AI が運営する AI トレーニングプラットフォーム Outlier を公開情報で検証したレポート。日本は公式の参加可能国に含まれる一方、仕事はプロジェクト制で供給が安定しない。日本在住者の参加条件と注意点を整理する。</span>
         <span class="report-card-more" data-i18n="readMore">レポートを読む →</span>
       </a>
+
+      <div class="report-rows">
+        <a class="report-row" href="reports/dataforce.html">
+          <span class="report-row-title" data-i18n="rDfTitle">DataForce 調査レポート：AIデータ案件の仕組みと日本在住者の参加条件</span>
+          <span class="report-row-date" data-i18n="rDfDate">2026年12月1日</span>
+          <span class="report-row-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="report-row" href="reports/telus.html">
+          <span class="report-row-title" data-i18n="rTlTitle">TELUS Digital 調査レポート：検索評価の在宅ワークと応募条件</span>
+          <span class="report-row-date" data-i18n="rTlDate">2026年12月1日</span>
+          <span class="report-row-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="report-row" href="reports/testerwork.html">
+          <span class="report-row-title" data-i18n="rTwTitle">TesterWork 調査レポート：アプリテストの仕組みと日本在住者の参加条件</span>
+          <span class="report-row-date" data-i18n="rTwDate">2026年12月1日</span>
+          <span class="report-row-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="report-row" href="reports/dankoe.html">
+          <span class="report-row-title" data-i18n="dkTitle">Dan Koe『2027年に最も儲かるAIビジネス』調査レポート</span>
+          <span class="report-row-date" data-i18n="dkDate">2026年11月29日</span>
+          <span class="report-row-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <a class="report-all" href="reports.html" data-i18n="viewAll">レポート一覧を見る →</a>
     </section>
     <!-- REPORTS-SECTION:END -->
 
@@ -2506,7 +2576,17 @@ $$
           dkDate: "2026年11月29日",
           dkTitle: "Dan Koe『2027年に最も儲かるAIビジネス』調査レポート",
           dkShort: "一人でブランド・コンテンツ・制作を回す「一人クリエイティブチーム」という働き方を検証した調査レポート。副業・独立を考える人に。",
-          readMore: "レポートを読む →"
+          readMore: "レポートを読む →",
+          rOlDate: "2026年12月1日",
+          rOlTitle: "Outlier 調査レポート：AIトレーニングの仕組みと日本在住者の参加条件",
+          rOlShort: "Scale AI が運営する AI トレーニングプラットフォーム Outlier を公開情報で検証したレポート。日本は公式の参加可能国に含まれる一方、仕事はプロジェクト制で供給が安定しない。日本在住者の参加条件と注意点を整理する。",
+          rDfDate: "2026年12月1日",
+          rDfTitle: "DataForce 調査レポート：AIデータ案件の仕組みと日本在住者の参加条件",
+          rTlDate: "2026年12月1日",
+          rTlTitle: "TELUS Digital 調査レポート：検索評価の在宅ワークと応募条件",
+          rTwDate: "2026年12月1日",
+          rTwTitle: "TesterWork 調査レポート：アプリテストの仕組みと日本在住者の参加条件",
+          viewAll: "レポート一覧を見る →"
         },
         zh: {
           barLabel: "最新报告",
@@ -2516,7 +2596,17 @@ $$
           dkDate: "2026年11月29日",
           dkTitle: "Dan Koe《2027 年最赚钱的 AI 生意》调研报告",
           dkShort: "拆解「一人创意团队」工作模式的调研报告——一个人如何同时做品牌、内容与生产。适合想做副业、独立创业的人。",
-          readMore: "阅读报告 →"
+          readMore: "阅读报告 →",
+          rOlDate: "2026年12月1日",
+          rOlTitle: "Outlier 调研报告：AI 训练工作的机制与日本在住者的参加条件",
+          rOlShort: "基于公开信息核查 Scale AI 运营的 AI 训练平台 Outlier 的报告：日本在官方允许参与的国家列表内，但工作为项目制、供给不稳定。整理日本在住者的参加条件与注意事项。",
+          rDfDate: "2026年12月1日",
+          rDfTitle: "DataForce 调研报告：AI 数据项目的机制与日本在住者的参加条件",
+          rTlDate: "2026年12月1日",
+          rTlTitle: "TELUS Digital 调研报告：搜索评估的居家工作与应募条件",
+          rTwDate: "2026年12月1日",
+          rTwTitle: "TesterWork 调研报告：应用测试的机制与日本在住者的参加条件",
+          viewAll: "查看全部报告 →"
         },
         en: {
           barLabel: "Latest report",
@@ -2526,7 +2616,17 @@ $$
           dkDate: "November 29, 2026",
           dkTitle: "Dan Koe's \"The Most Lucrative AI Business to Start in 2027\" — Research Report",
           dkShort: "A research report on the one-person creative team model — how one person runs brand, content and production solo. For aspiring solopreneurs and side-hustlers.",
-          readMore: "Read the report →"
+          readMore: "Read the report →",
+          rOlDate: "December 1, 2026",
+          rOlTitle: "Outlier Research Report: How AI Training Work Works and Conditions for Japan Residents",
+          rOlShort: "A public-source review of Outlier, the AI training platform run by Scale AI. Japan is on the official list of eligible countries, yet the project-based work comes with uncertain supply — conditions and cautions for Japan residents.",
+          rDfDate: "December 1, 2026",
+          rDfTitle: "DataForce Research Report: How AI Data Projects Work and Conditions for Japan Residents",
+          rTlDate: "December 1, 2026",
+          rTlTitle: "TELUS Digital Research Report: Search Evaluation Work and Japan Eligibility",
+          rTwDate: "December 1, 2026",
+          rTwTitle: "TesterWork Research Report: How App Testing Works and Who in Japan Can Join",
+          viewAll: "View all reports →"
         }
       };
       var lang = null;
