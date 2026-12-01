@@ -1666,6 +1666,11 @@
         </div>
         <p data-i18n="secSub">働き方をめぐる調査・検証レポートです。</p>
       </div>
+      <div class="rw-lang-switch" style="display:flex;gap:8px;margin:0 0 14px;">
+        <button type="button" onclick="rwSetLang('ja')" style="background:transparent;border:1px solid #3a3f4a;color:#e8cf98;border-radius:999px;padding:4px 12px;font-size:12px;cursor:pointer;">日本語</button>
+        <button type="button" onclick="rwSetLang('zh')" style="background:transparent;border:1px solid #3a3f4a;color:#9aa3b2;border-radius:999px;padding:4px 12px;font-size:12px;cursor:pointer;">中文</button>
+        <button type="button" onclick="rwSetLang('en')" style="background:transparent;border:1px solid #3a3f4a;color:#9aa3b2;border-radius:999px;padding:4px 12px;font-size:12px;cursor:pointer;">English</button>
+      </div>
 
       <a class="report-card" href="reports.html">
         <span class="report-card-date" data-i18n="dkDate">2026年11月29日</span>
@@ -2523,10 +2528,8 @@ $$
       };
       var lang = null;
       try { lang = window.localStorage.getItem("rw-lang"); } catch (e) { lang = null; }
-      if (!I18N[lang]) {
-        var nav = (navigator.language || "ja").toLowerCase();
-        lang = nav.indexOf("zh") === 0 ? "zh" : (nav.indexOf("en") === 0 ? "en" : "ja");
-      }
+      if (!I18N[lang]) { lang = "ja"; }
+      window.rwSetLang = function (l) { try { window.localStorage.setItem("rw-lang", l); } catch (e) {} location.reload(); };
       var dict = I18N[lang];
       document.querySelectorAll("[data-i18n]").forEach(function (el) {
         var key = el.getAttribute("data-i18n");
