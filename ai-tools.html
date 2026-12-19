@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>AIツール活用ガイド｜在宅ワーク・副業に使えるAIツール集｜MLucky</title>
+  <meta name="description" content="在宅ワークや副業の「調べる・書く・作る・整える」を助けるAIツールを用途別に紹介。文章・チャット、画像生成、音声・音楽、動画、効率化・自動化、履歴書支援の6分野から、無料プランで試せる代表的なツールを集めました（2026年12月時点）。">
+  <link rel="canonical" href="https://dbw-cyber.github.io/mlucky-remotework/ai-tools.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="MLucky">
+  <meta property="og:title" content="AIツール活用ガイド｜在宅ワーク・副業に使えるAIツール集｜MLucky">
+  <meta property="og:description" content="在宅ワークや副業に使えるAIツールを用途別に紹介。文章・チャット、画像生成、音声・音楽、動画、効率化・自動化、履歴書支援の6分野から、無料プランで試せる代表的なツールを集めました（2026年12月時点）。">
+  <meta property="og:url" content="https://dbw-cyber.github.io/mlucky-remotework/ai-tools.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#101112">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QT8DEPDFCJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QT8DEPDFCJ');
+  </script>
+  <style>
+    :root {
+      --bg: #101112; --panel: #191b1e; --panel-high: #222529;
+      --text: #f4f1eb; --muted: #b7b8bc; --soft: #999da5;
+      --gold: #e8cf98; --gold-light: #f5e3bd;
+      --line: rgba(255, 255, 255, .12); --radius: 20px; --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      font-size: 15px; line-height: 1.9; -webkit-text-size-adjust: 100%;
+      overflow-wrap: anywhere;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .header {
+      position: sticky; top: 0; z-index: 30;
+      border-bottom: 1px solid var(--line);
+      background: rgba(16, 17, 18, .94);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 76px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; }
+    .brand-mark {
+      display: grid; place-items: center; width: 39px; height: 39px;
+      border: 1px solid rgba(232, 207, 152, .45); border-radius: 12px;
+      color: var(--gold); font-family: Georgia, serif; font-size: 28px; font-style: italic; line-height: 1;
+    }
+    .brand-name { display: block; font-family: Georgia, serif; font-size: 25px; line-height: 1.2; }
+    .brand-caption { display: block; margin-top: 3px; color: var(--soft); font-size: 8px; letter-spacing: .16em; }
+    .nav { display: flex; align-items: center; gap: 22px; }
+    .nav a { font-size: 13px; color: var(--muted); }
+    .nav a:hover { color: var(--text); }
+    .nav-cta {
+      padding: 9px 16px; border: 1px solid rgba(232, 207, 152, .45);
+      border-radius: 999px; color: var(--gold) !important; font-weight: 650;
+    }
+    .article { max-width: 800px; margin: 0 auto; padding: 44px 0 10px; }
+    .breadcrumb { color: var(--soft); font-size: 12px; margin-bottom: 26px; }
+    .breadcrumb a { text-decoration: underline; text-underline-offset: 3px; }
+    .eyebrow {
+      display: block; margin-bottom: 10px; color: var(--gold);
+      font-size: 10px; font-weight: 700; letter-spacing: .19em; text-transform: uppercase;
+    }
+    h1 { font-size: clamp(28px, 5.4vw, 40px); line-height: 1.45; margin-bottom: 14px; }
+    .page-sub { color: var(--muted); font-size: 15px; margin-bottom: 30px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px; }
+    .tag {
+      padding: 5px 13px; border: 1px solid var(--line); border-radius: 999px;
+      color: var(--muted); font-size: 12px; background: var(--panel);
+    }
+    .summary-box {
+      border: 1px solid rgba(232, 207, 152, .35); border-left: 4px solid var(--gold);
+      border-radius: 14px; background: var(--panel); padding: 22px 24px; margin-bottom: 44px;
+    }
+    .summary-box h2 { font-size: 15px; margin-bottom: 12px; color: var(--gold-light); }
+    .summary-box dl { margin: 0; }
+    .summary-box .row { display: flex; gap: 14px; padding: 7px 0; }
+    .summary-box dt { flex: 0 0 92px; color: var(--gold); font-weight: 700; font-size: 13px; padding-top: 2px; }
+    .summary-box dd { margin: 0; color: var(--text); }
+    section.block { margin-bottom: 46px; }
+    section.block h2 {
+      font-size: clamp(20px, 3vw, 25px); margin-bottom: 16px;
+      padding-bottom: 10px; border-bottom: 1px solid var(--line);
+    }
+    section.block p { color: var(--muted); margin-bottom: 14px; }
+    section.block p strong, section.block li strong { color: var(--text); }
+    ol.steps, ul.plain { color: var(--muted); padding-left: 22px; margin: 0 0 14px; }
+    ol.steps li, ul.plain li { margin-bottom: 10px; }
+    .memo { border: 1px solid var(--line); border-radius: 14px; background: var(--panel); overflow: hidden; }
+    .memo .row { display: flex; gap: 14px; padding: 15px 20px; }
+    .memo .row + .row { border-top: 1px solid var(--line); }
+    .memo dt { flex: 0 0 108px; font-weight: 700; font-size: 13px; color: var(--gold-light); padding-top: 2px; }
+    .memo dd { margin: 0; color: var(--muted); }
+    .faq {
+      border: 1px solid var(--line); border-radius: 14px;
+      background: var(--panel); margin-bottom: 12px;
+    }
+    .faq summary {
+      min-height: 56px; padding: 17px 50px 17px 22px;
+      font-size: 14px; font-weight: 600; cursor: pointer; list-style: none;
+    }
+    .faq p { margin: 0; padding: 0 22px 20px; color: var(--muted); font-size: 13.5px; line-height: 2; }
+    .cta-box {
+      border: 1px solid rgba(232, 207, 152, .35); border-radius: 16px;
+      background: var(--panel); padding: 26px 24px; text-align: center; margin-bottom: 40px;
+    }
+    .cta-box p { color: var(--muted); font-size: 13px; margin-bottom: 16px; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 48px; padding: 11px 22px; border: 1px solid var(--line);
+      border-radius: 11px; background: transparent; color: var(--text);
+      font-size: 13px; font-weight: 650; text-align: center;
+    }
+    .button.primary { background: var(--gold); border-color: var(--gold); color: #211a10; }
+    .source-note { text-align: center; color: var(--soft); font-size: 12px; margin-top: 12px; }
+    .source-note a { text-decoration: underline; text-underline-offset: 3px; }
+    .related { display: flex; flex-wrap: wrap; gap: 10px; }
+    .related a {
+      padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px;
+      font-size: 13px; color: var(--muted); background: var(--panel);
+    }
+    .related a:hover { color: var(--gold); border-color: rgba(232, 207, 152, .45); }
+    .updated { color: var(--soft); font-size: 12px; margin-bottom: 8px; }
+    .fineprint { color: var(--soft); font-size: 12px; line-height: 1.9; }
+    footer { margin-top: 30px; padding: 36px 0 26px; border-top: 1px solid var(--line); background: rgba(0, 0, 0, .13); }
+    .footer-top { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
+    .footer-description { max-width: 310px; margin: 12px 0 0; color: var(--soft); font-size: 11px; }
+    .footer-links { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 4px 22px; max-width: 580px; }
+    .footer-links a { font-size: 13px; color: var(--muted); }
+    .footer-sns {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      padding-top: 18px;
+    }
+
+    .footer-sns a {
+      color: var(--muted);
+      line-height: 0;
+    }
+
+    .footer-sns a:hover { color: var(--gold); }
+
+    .footer-sns svg {
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+    }
+
+    .footer-bottom { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--soft); font-size: 11.5px; }
+    .footer-bottom p { margin-bottom: 6px; }
+    @media (max-width: 720px) {
+      .container { width: calc(100% - 36px); }
+      .header-inner { min-height: 68px; }
+      .brand-mark { width: 35px; height: 35px; }
+      .brand-name { font-size: 22px; }
+      .nav a:not(.nav-cta) { display: none; }
+      .summary-box .row, .memo .row { flex-direction: column; gap: 2px; }
+      .summary-box dt, .memo dt { flex: none; }
+      .footer-links { justify-content: flex-start; }
+    }
+    .tool-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .tool-card {
+      border: 1px solid var(--line); border-radius: 14px;
+      background: var(--panel); padding: 20px 22px;
+    }
+    .tool-card h3 { font-size: 17px; margin-bottom: 8px; }
+    .tool-card p { color: var(--muted); font-size: 13.5px; line-height: 1.95; margin-bottom: 8px; }
+    .tool-card p strong { color: var(--text); }
+    .tool-card .tool-link { margin-bottom: 0; }
+    .tool-card .tool-link a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 720px) { .tool-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="MLucky トップへ">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>
+          <span class="brand-name">MLucky</span>
+          <span class="brand-caption">REMOTE WORK GUIDE</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a href="index.html#services">サービスを探す</a>
+        <a href="index.html#compare">比較表</a>
+        <a href="index.html#guide">応募前の確認</a>
+        <a class="nav-cta" href="index.html#services">選択肢を見る ↓</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <article class="article">
+      <p class="breadcrumb"><a href="index.html">トップ</a> ＞ AIツール</p>
+      <span class="eyebrow">AI Tools</span>
+      <h1>在宅ワークに使えるAIツール</h1>
+      <p class="page-sub">副業や在宅ワークの「調べる・書く・作る・整える」を助けるAIツールを、用途別に集めました。まずは無料プランで触ってみて、自分の作業に合うかどうかを確かめるところから。</p>
+      <div class="tags"><span class="tag">AIツール</span><span class="tag">在宅ワーク 効率化</span><span class="tag">無料プランで試せる</span></div>
+      <div class="summary-box">
+        <h2>このページの読み方</h2>
+        <dl>
+        <div class="row"><dt>内容</dt><dd>文章・チャット、画像生成、音声・音楽、動画、効率化・自動化、仕事探し・履歴書支援。6つの用途に分けて、代表的なAIツールを紹介します。</dd></div>
+        <div class="row"><dt>料金の表記</dt><dd>価格は変わりやすいため、このページでは金額を載せていません。「無料プランあり」など、公式に案内されている範囲だけを書いています（2026年12月時点）。最新の条件は各ツールの公式サイトで確認してください。</dd></div>
+        <div class="row"><dt>大切な前提</dt><dd>ツールは作業を助けるもので、収入を保証するものではありません。また、案件の規約で生成AIの使用が制限される仕事もあります。仕事での利用前に、必ず規約を確認してください。</dd></div>
+        </dl>
+      </div>
+      <section class="block">
+        <span class="eyebrow">Writing &amp; Chat</span>
+        <h2>文章・チャット</h2>
+        <p>応募文、メール、レポートの下書きに。AIの文章は「たたき台」として使うと速く、最後は自分の言葉で直すのが前提です。長い募集要項の要点を抜き出すような使い方もできます。</p>
+        <div class="tool-grid">
+          <article class="tool-card">
+            <h3>ChatGPT</h3>
+            <p>文章の下書きから要約、アイデア出しまで幅広く使える対話型AI。募集要項を貼って「応募条件だけ抜き出して」と頼むような使い方もできます。</p>
+            <p><strong>向いている場面：</strong>まず1つ触るならここから。在宅ワーク全般の「書く・調べる」の土台に。</p>
+            <p><strong>料金：</strong>無料プランあり（利用回数・モデルに制限あり）</p>
+            <p class="tool-link"><a href="https://chatgpt.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Claude</h3>
+            <p>長い文章の読み込みと、落ち着いた文章づくりが得意な対話型AI。ガイドラインの読み解きや、丁寧な文面の下書きに向きます。</p>
+            <p><strong>向いている場面：</strong>長文の資料を読みながら作業する人。</p>
+            <p><strong>料金：</strong>無料プランあり（利用量に制限あり）</p>
+            <p class="tool-link"><a href="https://claude.ai/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Gemini</h3>
+            <p>Googleの対話型AI。検索と組み合わせた調べものや、Googleドキュメントなど普段の道具と並べて使う作業に。</p>
+            <p><strong>向いている場面：</strong>普段からGoogleのサービスを使う人。</p>
+            <p><strong>料金：</strong>無料で利用できる範囲あり（Googleアカウント）</p>
+            <p class="tool-link"><a href="https://gemini.google.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Perplexity</h3>
+            <p>出典リンクを示しながら答える、検索に特化したAI。答えの根拠をたどりやすいので、調べものの当たりをつけたいときに便利です。</p>
+            <p><strong>向いている場面：</strong>応募先の企業やサービスのことを、先に調べておきたいとき。</p>
+            <p><strong>料金：</strong>無料プランあり（高度な検索は回数制限あり）</p>
+            <p class="tool-link"><a href="https://www.perplexity.ai/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+        </div>
+      </section>
+      <section class="block">
+        <span class="eyebrow">Images</span>
+        <h2>画像生成</h2>
+        <p>SNS投稿の画像、資料の挿絵、ポートフォリオの見栄えづくりに。作った画像を仕事で使えるかどうかはツールごとに扱いが違うので、納品や公開の前に規約を確認してください。</p>
+        <div class="tool-grid">
+          <article class="tool-card">
+            <h3>Canva</h3>
+            <p>テンプレートから作るデザインツールに、AIの画像生成や文章生成が組み込まれたもの。投稿画像やバナーなど、「作る」作業全般をここで済ませられます。</p>
+            <p><strong>向いている場面：</strong>デザインの経験がなくても、見栄えのする画像が要るとき。</p>
+            <p><strong>料金：</strong>無料プランあり（AI機能の一部は有料プラン）</p>
+            <p class="tool-link"><a href="https://www.canva.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Adobe Firefly</h3>
+            <p>Adobeの生成AI。写真風の画像や文字の効果などをブラウザで生成でき、商用利用を意識した設計が特徴です。</p>
+            <p><strong>向いている場面：</strong>資料や投稿に使う画像を、きちんと作りたいとき。</p>
+            <p><strong>料金：</strong>無料で試せる範囲あり（生成クレジット制）</p>
+            <p class="tool-link"><a href="https://firefly.adobe.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Leonardo</h3>
+            <p>イラストやゲーム素材寄りの画像生成に強いAI。スタイルの細かい指定ができるので、世界観のある画像づくりに向きます。</p>
+            <p><strong>向いている場面：</strong>イラストや素材づくりを副業にしたい人。</p>
+            <p><strong>料金：</strong>無料プランあり（トークン制で上限あり）</p>
+            <p class="tool-link"><a href="https://leonardo.ai/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Image Creator（Microsoft Designer）</h3>
+            <p>文章から画像を作る、Microsoftのツール。思いついた場面を絵にする、くらいの軽い使い方が合います。</p>
+            <p><strong>向いている場面：</strong>ちょっとした挿絵や、アイデアのスケッチに。</p>
+            <p><strong>料金：</strong>無料（Microsoftアカウント／クレジット制）</p>
+            <p class="tool-link"><a href="https://www.bing.com/images/create" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+        </div>
+      </section>
+      <section class="block">
+        <span class="eyebrow">Voice &amp; Music</span>
+        <h2>音声・音楽</h2>
+        <p>ナレーション、読み上げ、BGMづくりに。声や楽曲の扱いはツールごとに規約が細かいので、公開・納品に使う前に必ず確認してください。</p>
+        <div class="tool-grid">
+          <article class="tool-card">
+            <h3>VOICEVOX</h3>
+            <p>日本語の読み上げに強い、無料の音声合成ソフト。キャラクターの声でテキストを読み上げられます。動画のナレーション作りに。</p>
+            <p><strong>向いている場面：</strong>日本語の読み上げ音声を作りたい人。</p>
+            <p><strong>料金：</strong>ソフトウェアは無料（声のキャラクターごとに利用条件あり）</p>
+            <p class="tool-link"><a href="https://voicevox.hiroshiba.jp/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>ElevenLabs</h3>
+            <p>多言語の音声合成と声の生成ができるサービス。自然な読み上げで知られ、英語のナレーションにもよく使われます。</p>
+            <p><strong>向いている場面：</strong>英語のナレーションや音声コンテンツを作る人。</p>
+            <p><strong>料金：</strong>無料プランあり（クレジット制）</p>
+            <p class="tool-link"><a href="https://elevenlabs.io/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Suno</h3>
+            <p>文章で指示すると、歌入りの曲を作ってくれる音楽生成AI。BGMや短いジングルの試作に使えます。</p>
+            <p><strong>向いている場面：</strong>動画や配信に使う短い音楽が欲しいとき。</p>
+            <p><strong>料金：</strong>無料プランあり（クレジット制／商用利用は有料プラン）</p>
+            <p class="tool-link"><a href="https://suno.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Udio</h3>
+            <p>Sunoと同じく、テキストから楽曲を作る音楽生成AI。ジャンルや雰囲気の指定の仕方に個性があります。</p>
+            <p><strong>向いている場面：</strong>音楽の試作を、比べながら進めたい人。</p>
+            <p><strong>料金：</strong>無料プランあり（クレジット制）</p>
+            <p class="tool-link"><a href="https://www.udio.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+        </div>
+      </section>
+      <section class="block">
+        <span class="eyebrow">Video</span>
+        <h2>動画</h2>
+        <p>短い動画の生成と、編集の自動化に。生成できる尺はまだ短めなので、「素材づくり」と割り切ると使いやすい分野です。</p>
+        <div class="tool-grid">
+          <article class="tool-card">
+            <h3>Runway</h3>
+            <p>テキストや画像から動画を作る、生成AIの代表格。実写では撮れない場面の試作にも使われます。</p>
+            <p><strong>向いている場面：</strong>短い映像素材を作りたい人。</p>
+            <p><strong>料金：</strong>無料プランあり（クレジット制）</p>
+            <p class="tool-link"><a href="https://runwayml.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Kling AI</h3>
+            <p>動きの表現に強い動画生成AI。無料でも試せますが、透かしや商用利用の扱いはプランによって変わります。</p>
+            <p><strong>向いている場面：</strong>映像の動きをいろいろ試したいとき。</p>
+            <p><strong>料金：</strong>無料プランあり（クレジット制／無料枠は商用利用不可）</p>
+            <p class="tool-link"><a href="https://kling.ai/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>CapCut</h3>
+            <p>動画編集アプリに、自動字幕や背景の除去といったAI機能が入ったもの。編集そのものを短く済ませたいときに。</p>
+            <p><strong>向いている場面：</strong>SNS向けの動画を日常的に作る人。</p>
+            <p><strong>料金：</strong>無料版あり（一部の機能・素材は有料）</p>
+            <p class="tool-link"><a href="https://www.capcut.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Vrew</h3>
+            <p>音声を自動で字幕化し、テキストを直す感覚で動画を編集できるツール。話す動画の編集が速くなります。</p>
+            <p><strong>向いている場面：</strong>解説動画やインタビューの字幕づくりに。</p>
+            <p><strong>料金：</strong>無料プランあり（利用量に制限あり）</p>
+            <p class="tool-link"><a href="https://vrew.voyagerx.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+        </div>
+      </section>
+      <section class="block">
+        <span class="eyebrow">Productivity</span>
+        <h2>効率化・自動化</h2>
+        <p>繰り返しの作業を、少しずつ機械に渡すための道具。いきなり全部を自動化しようとせず、週に何度もやる作業から1つずつ渡していくのが続きます。</p>
+        <div class="tool-grid">
+          <article class="tool-card">
+            <h3>Zapier</h3>
+            <p>アプリ同士をつないで、転記や通知を自動化するサービス。「メールが来たら表に記録する」といった小さな連携から始められます。</p>
+            <p><strong>向いている場面：</strong>手作業のコピー＆ペーストを減らしたい人。</p>
+            <p><strong>料金：</strong>無料プランあり（実行数に上限あり）</p>
+            <p class="tool-link"><a href="https://zapier.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Make</h3>
+            <p>Zapierと同じ自動化の分野で、処理の流れを図のように組めるのが特徴。少し複雑な連携にも対応できます。</p>
+            <p><strong>向いている場面：</strong>複数のアプリをまたぐ作業をまとめたい人。</p>
+            <p><strong>料金：</strong>無料プランあり（実行回数に上限あり）</p>
+            <p class="tool-link"><a href="https://www.make.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Gamma</h3>
+            <p>テキストを渡すと、スライドや簡単なWebページの形に整えてくれるツール。資料の初稿づくりの時間を短くできます。</p>
+            <p><strong>向いている場面：</strong>提案資料やレポートの見た目を素早く整えたいとき。</p>
+            <p><strong>料金：</strong>無料プランあり（クレジット制）</p>
+            <p class="tool-link"><a href="https://gamma.app/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Notta</h3>
+            <p>会議やインタビューの音声を文字に起こし、要約まで作る日本のサービス。議事録づくりの時間を圧縮できます。</p>
+            <p><strong>向いている場面：</strong>オンライン会議や取材の録音を、文章で残す人。</p>
+            <p><strong>料金：</strong>無料プランあり（文字起こしの時間に上限あり）</p>
+            <p class="tool-link"><a href="https://www.notta.ai/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+        </div>
+      </section>
+      <section class="block">
+        <span class="eyebrow">Job Search</span>
+        <h2>仕事探し・履歴書支援</h2>
+        <p>この分野は英語圏のサービスが中心です。日本の応募書類にそのまま使うものではありませんが、「書き方の型」を学ぶ用途なら十分に役立ちます。</p>
+        <div class="tool-grid">
+          <article class="tool-card">
+            <h3>Teal</h3>
+            <p>応募先の管理（トラッカー）と履歴書づくりが一体になったサービス。募集要項に合わせて履歴書を調整する機能があります。</p>
+            <p><strong>向いている場面：</strong>複数の応募を並行して進める人。</p>
+            <p><strong>料金：</strong>無料プランあり（AI生成はクレジット制）</p>
+            <p class="tool-link"><a href="https://www.tealhq.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Rezi</h3>
+            <p>採用システムに読み取られやすい履歴書づくりをうたう、AI履歴書ビルダー。募集要項とのキーワードの過不足を指摘してくれます。</p>
+            <p><strong>向いている場面：</strong>英文履歴書をきちんと作りたい人。</p>
+            <p><strong>料金：</strong>無料プランあり（作成数・ダウンロード数に上限あり）</p>
+            <p class="tool-link"><a href="https://www.rezi.ai/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+          <article class="tool-card">
+            <h3>Kickresume</h3>
+            <p>テンプレートが豊富な履歴書ビルダーで、AIの文章支援も付いています。見た目の整った1枚を作るのに向きます。</p>
+            <p><strong>向いている場面：</strong>初めての英文履歴書づくりに。</p>
+            <p><strong>料金：</strong>無料プランあり（一部のテンプレート・機能は有料）</p>
+            <p class="tool-link"><a href="https://www.kickresume.com/" target="_blank" rel="noopener">公式サイトを見る →</a></p>
+          </article>
+        </div>
+      </section>
+      <section class="block">
+        <span class="eyebrow">Getting Started</span>
+        <h2>AI副業のはじめ方</h2>
+        <p>道具から入ると、課金だけが増えがちです。順番は「仕事を知る → 道具を触る」が安全。当サイトの<a href="index.html#services" style="text-decoration:underline;text-underline-offset:3px;">サービス一覧</a>でやってみたい仕事の形を先に決めると、必要な道具が自然と絞れます。始め方の全体像は<a href="services/guide.html" style="text-decoration:underline;text-underline-offset:3px;">リモートワークの始め方</a>にもまとめています。</p>
+        <p>触り方は、無料プランから、1つの作業に1つだけ。たとえば「応募文の下書きにChatGPT」「会議の議事録にNotta」という具合に役割を決めると、向き不向きが見えてきます。</p>
+        <p>ひとつだけ、強く気をつけてほしい点があります。AIの評価やデータ作成の仕事では、成果物への生成AIの使用そのものが禁止されている場合があります。このページの道具は「応募の準備」や「自分の発信」に使うもの。案件の作業そのものへ使うかどうかは、必ず各サービスの規約を確認してから判断してください。</p>
+        <p>有料プランに進むかどうかは、「月に何時間、助けられたか」で判断するのがおすすめです。小さく始めて、助けられた時間が見えてから広げる。それが、このサイトのすすめ方です。</p>
+      </section>
+      <section class="block">
+        <span class="eyebrow">Related</span>
+        <h2>関連ページ</h2>
+        <div class="related">
+        <a href="index.html#services">サービス一覧 ― 仕事の選択肢を見る</a>
+        <a href="services/guide.html">リモートワークの始め方</a>
+        <a href="reports.html">調査レポート一覧</a>
+        </div>
+      </section>
+      <p class="updated">最終確認日：2026年12月19日（掲載内容は確認日時点の公式公開情報に基づきます）</p>
+      <p class="fineprint">このページは MLucky リモートワーク比較のAIツール紹介です。料金プランや機能は変更されることがあるため、最新の条件は各ツールの公式サイトでご確認ください。掲載の順序はおすすめ順位を表すものではありません。登録・採用・収入を保証するものではありません。各ツールの利用は、公式サイトの規約を確認したうえで、ご自身の判断で行ってください。</p>
+    </article>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="index.html" aria-label="MLucky トップへ">
+            <span class="brand-mark" aria-hidden="true">M</span>
+            <span>
+              <span class="brand-name">MLucky</span>
+              <span class="brand-caption">REMOTE WORK GUIDE</span>
+            </span>
+          </a>
+          <p class="footer-description">
+            条件を知って、自分に合う働き方を選ぶ。
+            日本在住者のための仕事探しガイド。
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="index.html#method">掲載方針</a>
+          <a href="about.html">運営者情報・広告表記</a>
+          <a href="privacy.html">プライバシーポリシー</a>
+          <a href="ai-tools.html">AIツール</a>
+          <a href="https://dbw-cyber.github.io/mlucky-uranai/">MLucky 強運占い</a>
+          <a href="https://dbw-cyber.github.io/mlucky-fashion/">SUN RAIN FASHION</a>
+          <a href="https://dbw-cyber.github.io/pdld/funnykitten/">FunnyKitten 公式サイト</a>
+          <a href="https://dbw-cyber.github.io/pdld/mlucky/">MLucky 総合案内</a>
+        </nav>
+      </div>
+      <div class="footer-sns">
+        <a href="https://jp.pinterest.com/mluckyaijp/" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg></a>
+        <a href="https://note.com/mluckyaijp" target="_blank" rel="noopener" aria-label="note"><svg viewBox="0 0 24 24"><path d="M5.15 20 L8.05 20 Q9 20 9 19.05 L9 13.9 C9 11.6 10.35 10.85 12 10.85 C13.65 10.85 15 11.5 15 13.4 L15 19.05 Q15 20 15.95 20 L18.85 20 Q19.8 20 19.8 19.05 L19.8 13.6 C19.8 9 16.9 6.2 12.7 6.2 L5.15 6.2 Q4.2 6.2 4.2 7.15 L4.2 19.05 Q4.2 20 5.15 20 Z"/></svg></a>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          募集状況・条件は変更される場合があります。
+          掲載内容は参考情報であり、応募可否・採用・報酬を保証しません。
+          広告・PR・紹介報酬があるリンクは、該当箇所に表示します。
+        </p>
+        <p>© 2026 MLucky</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
